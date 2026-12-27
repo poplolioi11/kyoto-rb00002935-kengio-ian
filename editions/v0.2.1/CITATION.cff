@@ -1,0 +1,44 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the specific dataset version and verify quotations against its historical source.",
+  "title": "見宜翁醫按(1759 年求板,京都大學 シ/124) / Kengiō ian [Medical accounts of Master Kengiō]: Transcription Dataset",
+  "type": "dataset",
+  "version": "0.2.1",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "repository-code": "https://github.com/poplolioi11/kyoto-rb00002935-kengio-ian",
+  "keywords": [
+    "見宜翁醫按",
+    "松下見林",
+    "古林見宜",
+    "江戶醫學史",
+    "醫家傳記",
+    "病例",
+    "醫學教育史",
+    "富士川文庫",
+    "Kengiō ian",
+    "Matsushita Kenrin",
+    "medical biography",
+    "medical cases",
+    "kanbun",
+    "History of Medicine",
+    "醫學史",
+    "History of Japanese medicine",
+    "日本醫學史",
+    "Medical case records",
+    "醫案",
+    "Medical education",
+    "醫學教育",
+    "Kanbun kundoku",
+    "漢文訓讀",
+    "Kunten",
+    "訓點"
+  ],
+  "url": "https://github.com/poplolioi11/kyoto-rb00002935-kengio-ian/releases/tag/v0.2.1"
+}

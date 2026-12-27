@@ -1,0 +1,42 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.24399747",
+  "base_archive_sha256": "d0cdd6cb8458bfeaa9d0110559b5a490be577c0b2983f9d22272155dfe49442b",
+  "concept_doi": "10.5281/zenodo.24399667",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted, non-blind AI comparison of the listed glyphs with the same witness. No human or expert verification.",
+  "position_convention": "Unicode codepoints in the complete marked JSON unit, including punctuation. Zero-based, end excluded. Boxes are approximate [left, top, right, bottom] on the cited image at its recorded size.",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 25,
+      "unit": "f25-r-c07",
+      "start": 14,
+      "end": 15,
+      "before": "唇",
+      "after": "脣",
+      "decision": "採用",
+      "reason": "「自若而」下字的辰部下方有窄長月形，內有兩筆，右豎末端有鉤。依下部字形錄「脣」。",
+      "source_image_sha256": "b57ea1abfe2ec5639f2c8cd1366a2e7a873d32bdc04d02dc786a58e05df73443",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002935%2FRB00002935_00025_0.ptif/full/2000,/0/default.jpg",
+      "image_size": [
+        2000,
+        1335
+      ],
+      "bbox_xyxy": [
+        1099,
+        910,
+        1193,
+        1030
+      ],
+      "bbox_scope": "approximate glyph vicinity",
+      "column_bbox_xyxy": [
+        1102,
+        256,
+        1182,
+        1114
+      ]
+    }
+  ]
+}

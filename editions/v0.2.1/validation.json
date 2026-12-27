@@ -1,0 +1,31 @@
+{
+  "version": "0.2.1",
+  "page_count": 49,
+  "units": 477,
+  "unit_type": "columns",
+  "edited_codepoints": 1,
+  "issue_records": 90,
+  "xml_relaxng": "TEI P5 4.12.0 tei_all",
+  "xml_schema_url": "https://www.tei-c.org/Vault/P5/4.12.0/xml/tei/custom/schema/relaxng/tei_all.rng",
+  "xml_schema_sha256": "b0f115095ead2ccc6933aa3365c6f4a82cba3b2ec7eee7f76bb616d7a63b7e48",
+  "cff_schema": "1.2.0",
+  "cff_schema_sha256": "0b8d22140da702d766df318dcff3a91af2f39521298dcf36d76315fd99cc169b",
+  "ordered_text_roundtrip": "passed",
+  "checks": [
+    "Declared changes only against previous archive",
+    "Complete primary unit order and text in JSON, TXT and TEI",
+    "TEI identifiers and Relax NG validation",
+    "CFF JSON Schema validation",
+    "Unchanged license and historical correction data",
+    "Source inventory and page features"
+  ],
+  "scope": "File consistency only. No Schematron, human or expert review, or accuracy measurement.",
+  "content_sha256": {
+    "transcription.json": "6fcb6a2036ca95ca06fa78cef038b58200ae499f704671f75d1cf67a67d39d7e",
+    "transcription.txt": "a97f617433f69d8f0945929c356a12bf5e955471c19ab316b3e06225c2736e3d",
+    "transcription.tei.xml": "04fc7465127c3a0de5023f5c182f910f8dbd6e2cce012d8a80321eb82e40d3ee",
+    "errata.json": "76a251b58b7681ee63e31da6228983d8a81436cc58b725d6fe3d8d809382a6eb",
+    "CITATION.cff": "7c3c602f087452a60efbbb28552fc4524d3e6ea953bfeb71ec7bb610f80bcd82",
+    "provenance.json": "546fc7a4f4579fcc429527818a8f0f42045a654796a88071450ab7cd6584a160"
+  }
+}
